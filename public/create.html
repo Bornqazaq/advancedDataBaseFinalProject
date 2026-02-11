@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Create Post</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <div>
+        <a href="posts.html">Home</a>
+        <a href="create.html">Create</a>
+      </div>
+      <div class="nav-right">
+        <button onclick="logout()">Logout</button>
+      </div>
+    </div>
+
+    <h2>Create New Post</h2>
+
+    <input type="text" id="title" placeholder="Title" />
+    <textarea id="description" placeholder="Description"></textarea>
+    <input type="text" id="country" placeholder="Country" />
+    <input type="text" id="tags" placeholder="Tags (comma separated)" />
+    <input type="text" id="photos" placeholder="Photo URLs (comma separated)" />
+
+    <button onclick="createPost()">Create</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
